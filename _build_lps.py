@@ -1303,7 +1303,7 @@ def build_suburb_page(s, last_mod="2026-05-15"):
             ("Material export and cartage", "Cartage out", "material-export-cartage.webp"),
         ],
         "areas": [suburb] + [a for a in DEFAULT_AREAS if a != suburb],
-        "areas_intro": f"We work {suburb} and the surrounding suburbs daily out of our Mount Waverley yard. {s['drive_note']} Sample of suburbs we regularly work in:",
+        "areas_intro": f"We work {suburb} and the surrounding suburbs daily out of our Mount Waverley yard. {s['drive_note']} For how the ground changes around the city, see <a href=\"../\" class=\"text-brand-darker font-semibold\">earthworks across Melbourne</a>. Sample of suburbs we regularly work in:",
         "faqs": [
             (f"Do you service {suburb}?", f"Yes. {s['drive_note']} Most {suburb} jobs are quoted within 24 to 48 hours of contact."),
             (f"How much does a site cut cost in {suburb}?", f"Site cut pricing in {suburb} depends on volume, access, soil type and tipping. Most residential site cuts fall between $3,000 and $15,000. We provide a fixed quote after a free on-site assessment."),
